@@ -1,0 +1,28 @@
+.portfolio{
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #20312d;
+}
+
+nav, main{
+    padding: 1.25rem;
+    /* overflow-wrap: anywhere; */
+}
+
+nav {
+    background: lightpink;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem 1rem;
+    color: darkpink;
+    text-decoration: none;
+}

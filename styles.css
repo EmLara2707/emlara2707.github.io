@@ -1,9 +1,12 @@
+body {
+    margin: 0
+}
+
 .portfolio{
     display: grid;
     grid-template-columns: 12rem minmax(0, 1fr);
     font: 1rem/1.5 system-ui, sans-serif;
     color: #20312d;
-    margin: 0;
 }
 
 nav, main{

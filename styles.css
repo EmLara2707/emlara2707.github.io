@@ -7,8 +7,9 @@
 }
 
 nav, main{
-    padding: 1.25rem;
-    /* overflow-wrap: anywhere; */
+    padding-top: 3rem;
+    padding-left: 1.5rem;
+    overflow-wrap: anywhere;
 }
 
 nav {
@@ -16,6 +17,7 @@ nav {
 }
 
 nav ul {
+    font-size: 1rem;
     list-style: none;
     padding: 0;
     margin: 0;
@@ -24,13 +26,44 @@ nav ul {
 nav a {
     display: block;
     padding: 0.5rem 1rem;
-    color: darkpink;
+    color: #b8005c;
     text-decoration: none;
 }
 
+.profile {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+p {
+    font-size: 1.25rem;
+}
+
 .profile-picture {
-    width: 15rem;
-    height: 15rem;
+    width: 13rem;
+    height: 13rem;
     border-radius: 25%;
     margin: 1rem;
+    border: 0.25rem solid lightpink;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+    padding: 3rem;
+    margin: 1rem;
+    list-style: none;
+}
+
+.project-image {
+    width: 75%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
 }

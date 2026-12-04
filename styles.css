@@ -27,3 +27,10 @@ nav a {
     color: darkpink;
     text-decoration: none;
 }
+
+.profile-picture {
+    width: 15rem;
+    height: 15rem;
+    border-radius: 25%;
+    margin: 1rem;
+}

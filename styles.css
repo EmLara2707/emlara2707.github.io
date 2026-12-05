@@ -3,6 +3,7 @@
     --sidebar-color: #F4E4E5;
     --header-color: #632D3B;
     --text-color: #78696B;
+    --border-color: #DFAEB7;
     --font-family: system-ui, sans-serif;
 }
 
@@ -32,7 +33,7 @@ nav ul {
 
 nav a {
     display: block;
-    color: var(--text-color);
+    color: var(--header-color);
     text-decoration: none;
     letter-spacing: 0.05rem;
     font-weight: bold;
@@ -42,16 +43,135 @@ nav a {
 
 main {
     margin: 1rem;
-    padding: 3rem;
+    padding: 1.5rem;
+    overflow-wrap: anywhere;
 }
 
-#home {
+.section-profile {
     display: flex;
     flex-direction: row;
+    gap: 3rem;
+    align-items: center;
+    max-width: 100%;
 }
 
-#profile-picture {
+.profile-picture {
     width: 16rem;
     height: 16rem;
     border-radius: 25%;
+    border: 0.3rem solid var(--border-color);
+}
+
+h1 {
+    color: var(--header-color);
+    font-size: 2.5rem;
+    margin: 0 0 1rem 0;
+    letter-spacing: 0.05rem;
+    line-height: 1.5;
+}
+
+h2 {
+    color: var(--header-color);
+    font-size: 2rem;
+    margin: 0 0 1rem 0;
+    letter-spacing: 0.05rem;
+    line-height: 1.5;
+}
+
+p {
+    margin: 0.5rem 0;
+    line-height: 1.5;
+    font-size: 1.125rem;
+}
+
+.section-projects, .section-certifications {
+    margin-top: 3rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(25rem, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--sidebar-color);
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 1rem;
+}
+
+h3 {
+    color: var(--header-color);
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+    letter-spacing: 0.05rem;
+    padding: 0.75rem 0 0.5rem 0;
+}
+
+.tags {
+    font-size: 1rem;
+    font-weight: bold;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-width: 100%;
+    margin-top: 0.5rem;
+    color: var(--header-color);
+}
+
+.certification-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.certification-item img {
+    display: block;
+    object-position: center;
+    width: auto;
+    height: 12rem;
+}
+
+.certification-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 0.1rem solid var(--border-color);
+}
+
+.button {
+    display: inline-block;
+    margin-left: 1.25rem;
+    padding: 0.25rem 1rem;
+    background-color: #DFAEB7;
+    color: var(--header-color);
+    text-decoration: none;
+    border-radius: 0.75rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+}
+
+.card a.button {
+    margin-left: 0;
+    padding: 0.25rem 1rem;
+    width: fit-content;
+    border-radius: 0.75rem;
+    background-color: var(--header-color);
+    color: var(--bg-color);
+    text-decoration: none;
+    margin-top: auto;
 }

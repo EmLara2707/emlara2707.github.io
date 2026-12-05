@@ -1,69 +1,57 @@
-.portfolio{
-    display: grid;
-    grid-template-columns: 12rem minmax(0, 1fr);
-    font: 1rem/1.5 system-ui, sans-serif;
-    color: #20312d;
-    margin: 0;
+:root {
+    --bg-color: #FFF9F6;
+    --sidebar-color: #F4E4E5;
+    --header-color: #632D3B;
+    --text-color: #78696B;
+    --font-family: system-ui, sans-serif;
 }
 
-nav, main{
-    padding-top: 3rem;
-    padding-left: 1.5rem;
-    overflow-wrap: anywhere;
+.portfolio {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr) 12rem;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font: 1.25rem/1.5 var(--font-family);
+    margin: 0;
+    padding: 0;
 }
 
 nav {
-    background: lightpink;
+    background-color: var(--sidebar-color);
+    padding: 1.25rem 0 0 1rem;
+    overflow-wrap: anywhere;
 }
 
 nav ul {
-    font-size: 1rem;
     list-style: none;
-    padding: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 0;
     margin: 0;
 }
 
 nav a {
     display: block;
-    padding: 0.5rem 1rem;
-    color: #b8005c;
+    color: var(--text-color);
     text-decoration: none;
+    letter-spacing: 0.05rem;
+    font-weight: bold;
+    font-size: 1.15rem;
+    padding: 1rem 1rem;
 }
 
-.profile {
+main {
+    margin: 1rem;
+    padding: 3rem;
+}
+
+#home {
     display: flex;
     flex-direction: row;
-    align-items: flex-start;
-    gap: 1.5rem;
 }
 
-p {
-    font-size: 1.25rem;
-}
-
-.profile-picture {
-    width: 13rem;
-    height: 13rem;
+#profile-picture {
+    width: 16rem;
+    height: 16rem;
     border-radius: 25%;
-    margin: 1rem;
-    border: 0.25rem solid lightpink;
-}
-
-.card {
-    border: 1px solid #ccc;
-    border-radius: 1rem;
-    padding: 3rem;
-    margin: 1rem;
-    list-style: none;
-}
-
-.project-image {
-    width: 75%;
-    height: auto;
-    border-radius: 1rem;
-}
-
-ul {
-    padding: 0;
-    list-style: none;
 }

@@ -44,6 +44,9 @@ nav a {
 main {
     margin: 1rem;
     padding: 1.5rem;
+}
+
+.intro p {
     overflow-wrap: anywhere;
 }
 
@@ -174,4 +177,54 @@ h3 {
     color: var(--bg-color);
     text-decoration: none;
     margin-top: auto;
+}
+
+/* For Large Tablet */
+@media (max-width: 80.25rem) {
+    .portfolio {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* For Small Tablet */
+@media (max-width: 56rem) {
+    .portfolio {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+/* For Mobile */
+@media (max-width: 42.3125rem) {
+    main {
+        padding: 0;
+    }
+
+    .section-profile {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .profile-picture {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    .certification-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
 }
